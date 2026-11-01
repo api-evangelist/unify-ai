@@ -1,4 +1,4 @@
-# Unify (unify-ai)
+# Unify
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,70 +64,176 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Unify is an LLM routing and model gateway platform that enables developers to access 100+ large language model providers through a single unified REST API and API key. The platform dynamically routes each prompt to the optimal model based on user-defined preferences across quality, speed, and cost dimensions, using live runtime benchmarks updated continuously across providers including OpenAI, Anthropic, Mistral, Together AI, Replicate, Groq, DeepSeek, Vertex AI, and many more. Developers can benchmark models on their own prompts, switch providers without rewriting application code, and monitor cost and performance through the observability dashboard at console.unify.ai.
+Unify is an LLM routing and model gateway platform that enables developers to access 100+ large language model providers through a single unified REST API and API key. The platform dynamically routes each prompt to the optimal model based on user-defined preferences across quality, speed, and cost dimensions, using live runtime benchmarks updated continuously across providers including OpenAI, Anthropic, Mistral, Together AI, Replicate, Groq, DeepSeek, and many more. Unify provides an observability dashboard for comparing model and provider performance, automatic fallback routing, and caching capabilities to reduce redundant API calls. Developers can benchmark models on their own prompts using standardized datasets and switch providers without rewriting application code using the unified model@provider endpoint syntax.
 
-APIs.json: https://raw.githubusercontent.com/api-evangelist/unify-ai/refs/heads/main/apis.yml
+**Areas:** LLM · Artificial Intelligence · LLM Routing · Model Gateway · AI Gateway · OpenAI · Anthropic · Mistral · Benchmarking · Model Comparison · AI Infrastructure · Machine Learning
 
-Naftiko: https://github.com/naftiko/fleet?utm_source=api-evangelist&utm_medium=readme&utm_campaign=unify-ai-api-evangelist&utm_content=repo
+## Unify on APIs.io
 
-## Tags
+Everything profiled for Unify is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/unify-ai/](https://apis.io/providers/unify-ai/)** — or go straight to one of the APIs or properties below.
 
-- LLM
-- AI
-- Large Language Models
-- LLM Routing
-- Model Gateway
-- AI Gateway
-- OpenAI
-- Anthropic
-- Mistral
-- Benchmarking
-- Model Comparison
-- AI Infrastructure
-- Machine Learning
+### APIs (8)
 
-## APIs
+- [Unify Agent API](https://apis.io/apis/unify-ai/unify-ai-agent-api/) — Send messages to and retrieve messages from assistants
+- [Unify Assistants API](https://apis.io/apis/unify-ai/unify-ai-assistants-api/) — Create and manage AI assistants within your workspace
+- [Unify Contexts API](https://apis.io/apis/unify-ai/unify-ai-contexts-api/) — Named sub-collections of logs within a project
+- [Unify Logs API](https://apis.io/apis/unify-ai/unify-ai-logs-api/) — Structured logging — create, query, derive, and manage log entries
+- [Unify Organizations API](https://apis.io/apis/unify-ai/unify-ai-organizations-api/) — Multi-user organization management
+- [Unify Platform API](https://apis.io/apis/unify-ai/unify-ai-platform-api/) — Platform-level utilities including credits and user info
+- [Unify Projects API](https://apis.io/apis/unify-ai/unify-ai-projects-api/) — Create and manage projects for organizing logs and contexts
+- [Unify Spaces API](https://apis.io/apis/unify-ai/unify-ai-spaces-api/) — Collaboration spaces for grouping assistants
 
-| Name | Description | Base URL |
-|------|-------------|----------|
-| Unify Universal API | Single REST endpoint for routing LLM requests to 100+ model providers using Bearer token auth and model@provider syntax | https://api.unify.ai/v0 |
+### Published properties
 
-## Plans, Rate Limits, and FinOps
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-| Resource | File |
-|----------|------|
-| Plans and Pricing | [plans/unify-ai-plans-pricing.yml](plans/unify-ai-plans-pricing.yml) |
-| Rate Limits | [rate-limits/unify-ai-rate-limits.yml](rate-limits/unify-ai-rate-limits.yml) |
-| FinOps Framework | [finops/unify-ai-finops.yml](finops/unify-ai-finops.yml) |
+#### Agentic access (1)
 
-**Pricing summary:** New users receive $50 in free credits. Beyond that, pricing is pay-as-you-go and consumption-based, with costs flowing from the underlying LLM providers plus Unify's routing overhead. Enterprise custom benchmark services available on request.
+Which operations an agent can call, which act, and which need a human in the loop.
 
-**Rate limits:** Limits are tier-dependent and credit-balance gated. Provider-level limits depend on the upstream model chosen; BYOK (bring your own provider API keys) is supported to use your own provider quotas.
+- [Unify Ai Agentic Access](https://apis.io/agentic-access/unify-ai/unify-ai-agentic-access/)
 
-**FinOps:** Unify's optimizer routing is itself a FinOps tool, automatically selecting the cheapest provider meeting quality and latency thresholds. Cost tagging, caching, fallback routing, and BYOK are primary optimization levers.
+#### JSON Schema (2)
 
-## Timestamps
+The data models the API reads and writes.
 
-| Field | Value |
-|-------|-------|
-| Created | 2026-06-12 |
-| Modified | 2026-06-12 |
+- [Unify Assistant](https://apis.io/schemas/unify-ai/unify-ai-assistant/)
+- [Unify Log Entry](https://apis.io/schemas/unify-ai/unify-ai-log/)
 
-## Common
+#### JSON-LD (1)
 
-| Type | URL |
-|------|-----|
-| Website | https://unify.ai |
-| Documentation | https://docs.unify.ai |
-| GitHub Org | https://github.com/unifyai |
-| LinkedIn | https://uk.linkedin.com/company/letsunifyai |
-| Blog | https://unify.ai/blog |
-| Pricing | https://unify.ai/pricing |
-| Status Page | https://statusgator.com/services/unify |
-| X (Twitter) | https://x.com/letsunifyai |
+Linked-data contexts for the provider's vocabulary.
 
-## Maintainers
+- [Unify Ai Context](https://apis.io/jsonld/unify-ai/unify-ai-context/)
 
-| Name | Email |
-|------|-------|
-| Kin Lane | kin@apievangelist.com |
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Unify Ai Vocabulary](https://apis.io/vocabularies/unify-ai/unify-ai-vocabulary/)
+
+#### Examples (2)
+
+Example requests and responses.
+
+- [Unify Ai Create Log Example](https://apis.io/examples/unify-ai/unify-ai-create-log-example/)
+- [Unify Ai Send Message Example](https://apis.io/examples/unify-ai/unify-ai-send-message-example/)
+
+#### Collections (16)
+
+Postman and Open Collection request collections.
+
+- [Unify Universal Agent API](https://apis.io/collections/unify-ai/open-unify-ai-agent-api/)
+- [Unify Universal Agent Assistants API](https://apis.io/collections/unify-ai/open-unify-ai-assistants-api/)
+- [Unify Universal Agent Contexts API](https://apis.io/collections/unify-ai/open-unify-ai-contexts-api/)
+- [Unify Universal Agent Logs API](https://apis.io/collections/unify-ai/open-unify-ai-logs-api/)
+- [Unify Universal Agent Organizations API](https://apis.io/collections/unify-ai/open-unify-ai-organizations-api/)
+- [Unify Universal Agent Platform API](https://apis.io/collections/unify-ai/open-unify-ai-platform-api/)
+- [Unify Universal Agent Projects API](https://apis.io/collections/unify-ai/open-unify-ai-projects-api/)
+- [Unify Universal Agent Spaces API](https://apis.io/collections/unify-ai/open-unify-ai-spaces-api/)
+- [Unify Universal Agent API](https://apis.io/collections/unify-ai/postman-unify-ai-agent-api/)
+- [Unify Universal Agent Assistants API](https://apis.io/collections/unify-ai/postman-unify-ai-assistants-api/)
+- [Unify Universal Agent Contexts API](https://apis.io/collections/unify-ai/postman-unify-ai-contexts-api/)
+- [Unify Universal Agent Logs API](https://apis.io/collections/unify-ai/postman-unify-ai-logs-api/)
+- [Unify Universal Agent Organizations API](https://apis.io/collections/unify-ai/postman-unify-ai-organizations-api/)
+- [Unify Universal Agent Platform API](https://apis.io/collections/unify-ai/postman-unify-ai-platform-api/)
+- [Unify Universal Agent Projects API](https://apis.io/collections/unify-ai/postman-unify-ai-projects-api/)
+- [Unify Universal Agent Spaces API](https://apis.io/collections/unify-ai/postman-unify-ai-spaces-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Unify — jsonschema rules](https://apis.io/rules/unify-ai/unify-ai-jsonschema-spectral-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Unify Ai Authentication](https://apis.io/security/unify-ai/unify-ai-authentication/)
+- [Unify Ai Domain Security](https://apis.io/security/unify-ai/unify-ai-domain-security/)
+- [Unify Ai Trust Center](https://apis.io/security/unify-ai/unify-ai-trust-center/)
+- [Unify Ai Vulnerability Disclosure](https://apis.io/security/unify-ai/unify-ai-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Unify Ai Plans Pricing](https://apis.io/plans/unify-ai/unify-ai-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Unify Ai Rate Limits](https://apis.io/rate-limits/unify-ai/unify-ai-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Unify Ai Finops](https://apis.io/finops/unify-ai/unify-ai-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://unify.ai)
+- [Documentation](https://docs.unify.ai)
+- [Pricing](https://unify.ai/pricing)
+- [Blog](https://unify.ai/blog)
+- [Status](https://statusgator.com/services/unify)
+
+## API Evangelist rating
+
+**Kin Score 42.9** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 64.3 |
+| Contract governance | 23.5 |
+| Operational transparency | 39.5 |
+| Developer ergonomics | 25.0 |
+| Access clarity | 26.3 |
+
+**Agent readiness 21.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | documented (partial credit) |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 25.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/unify-ai/](https://apis.io/providers/unify-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Unify: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/unify-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
