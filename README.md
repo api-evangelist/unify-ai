@@ -72,7 +72,7 @@ Unify is an LLM routing and model gateway platform that enables developers to ac
 
 Everything profiled for Unify is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/unify-ai/](https://apis.io/providers/unify-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (9)
 
 - [Unify Agent API](https://apis.io/apis/unify-ai/unify-ai-agent-api/) — Send messages to and retrieve messages from assistants
 - [Unify Assistants API](https://apis.io/apis/unify-ai/unify-ai-assistants-api/) — Create and manage AI assistants within your workspace
@@ -82,6 +82,7 @@ Everything profiled for Unify is published on APIs.io rather than in this reposi
 - [Unify Platform API](https://apis.io/apis/unify-ai/unify-ai-platform-api/) — Platform-level utilities including credits and user info
 - [Unify Projects API](https://apis.io/apis/unify-ai/unify-ai-projects-api/) — Create and manage projects for organizing logs and contexts
 - [Unify Spaces API](https://apis.io/apis/unify-ai/unify-ai-spaces-api/) — Collaboration spaces for grouping assistants
+- [Unify Gateway API](https://apis.io/apis/unify-ai/unify-ai-gateway-api/) — Core gateway API providing health and trajectory endpoints
 
 ### Published properties
 
@@ -91,7 +92,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Unify Ai Agentic Access](https://apis.io/agentic-access/unify-ai/unify-ai-agentic-access/)
+- [Unify Agentic Access](https://apis.io/agentic-access/unify-ai/unify-ai-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -116,8 +117,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Unify Ai Create Log Example](https://apis.io/examples/unify-ai/unify-ai-create-log-example/)
-- [Unify Ai Send Message Example](https://apis.io/examples/unify-ai/unify-ai-send-message-example/)
+- [Unify Create Log Example](https://apis.io/examples/unify-ai/unify-ai-create-log-example/)
+- [Unify Send Message Example](https://apis.io/examples/unify-ai/unify-ai-send-message-example/)
 
 #### Collections (16)
 
@@ -140,38 +141,39 @@ Postman and Open Collection request collections.
 - [Unify Universal Agent Projects API](https://apis.io/collections/unify-ai/postman-unify-ai-projects-api/)
 - [Unify Universal Agent Spaces API](https://apis.io/collections/unify-ai/postman-unify-ai-spaces-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Unify — jsonschema rules](https://apis.io/rules/unify-ai/unify-ai-jsonschema-spectral-rules/)
+- [Unify API Rules](https://apis.io/rules/unify-ai/unify-ai-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Unify Ai Authentication](https://apis.io/security/unify-ai/unify-ai-authentication/)
-- [Unify Ai Domain Security](https://apis.io/security/unify-ai/unify-ai-domain-security/)
-- [Unify Ai Trust Center](https://apis.io/security/unify-ai/unify-ai-trust-center/)
-- [Unify Ai Vulnerability Disclosure](https://apis.io/security/unify-ai/unify-ai-vulnerability-disclosure/)
+- [Unify Authentication](https://apis.io/security/unify-ai/unify-ai-authentication/)
+- [Unify Domain Security](https://apis.io/security/unify-ai/unify-ai-domain-security/)
+- [Unify Trust Center](https://apis.io/security/unify-ai/unify-ai-trust-center/)
+- [Unify Vulnerability Disclosure](https://apis.io/security/unify-ai/unify-ai-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Unify Ai Plans Pricing](https://apis.io/plans/unify-ai/unify-ai-plans-pricing/)
+- [Unify Plans Pricing](https://apis.io/plans/unify-ai/unify-ai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Unify Ai Rate Limits](https://apis.io/rate-limits/unify-ai/unify-ai-rate-limits/)
+- [Unify Rate Limits](https://apis.io/rate-limits/unify-ai/unify-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Unify Ai Finops](https://apis.io/finops/unify-ai/unify-ai-finops/)
+- [Unify Finops](https://apis.io/finops/unify-ai/unify-ai-finops/)
 
 ## Where to find this API
 
@@ -179,24 +181,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://unify.ai)
 - [Documentation](https://docs.unify.ai)
-- [Pricing](https://unify.ai/pricing)
 - [Blog](https://unify.ai/blog)
+- [Compliance](https://unify.ai/security)
+- [Privacy policy](https://unify.ai/privacy)
 - [Status](https://statusgator.com/services/unify)
 
 ## API Evangelist rating
 
-**Kin Score 42.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 64.3 |
+| Discoverability | 73.2 |
+| Contract quality | 73.4 |
 | Contract governance | 23.5 |
-| Operational transparency | 39.5 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 25.0 |
-| Access clarity | 26.3 |
+| Access clarity | 21.3 |
 
-**Agent readiness 21.8** — agent-aware
+**Agent readiness 21.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -221,6 +224,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 25.5** — Horizontal (data, software, accessibility, platform)
 
